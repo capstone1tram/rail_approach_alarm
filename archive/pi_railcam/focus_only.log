@@ -1,0 +1,104 @@
+[0:57:44.474036873] [5151]  INFO Camera camera_manager.cpp:340 libcamera v0.7.2+rpt20261009
+[0:57:44.482814512] [5161]  INFO RPI pisp.cpp:725 libpisp version v1.7.0 07-08-2026 (09:22:13)
+[0:57:44.490691593] [5161]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/imx477.json
+[0:57:44.497787227] [5161]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@88000/imx477@1a' for pipeline handler rpi/pisp
+[0:57:44.497827467] [5161]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@88000/imx477@1a to CFE device /dev/media0 and ISP device /dev/media1 using PiSP variant BCM2712_C0
+[0:57:44.500244105] [5161]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+[0:57:44.500266383] [5161]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+[0:57:44.500692366] [5151]  INFO Camera camera.cpp:1216 configuring streams: (0) 2028x1520-RGB888/Rec709/Rec709/None/Full (1) 2028x1520-BGGR_PISP_COMP1/RAW
+[0:57:44.500781921] [5161]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/imx477@1a - Selected sensor format: 2028x1520-SBGGR12_1X12/RAW - Selected CFE format: 2028x1520-PC1B/RAW
+qt.qpa.plugin: Could not find the Qt platform plugin "wayland" in "/home/bim-tram/tram_pi/.venv/lib/python3.13/site-packages/cv2/qt/plugins"
+QFontDatabase: Cannot find font directory /home/bim-tram/tram_pi/.venv/lib/python3.13/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/bim-tram/tram_pi/.venv/lib/python3.13/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/bim-tram/tram_pi/.venv/lib/python3.13/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/bim-tram/tram_pi/.venv/lib/python3.13/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/bim-tram/tram_pi/.venv/lib/python3.13/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+[FOCUS] 렌즈 초점 링을 돌려 SHARP 값이 가장 높게. 준비되면 창에서 s (또는 터미널에 s + Enter), 취소는 q
+[FOCUS] sharpness 2.8 (best 2.8)
+[FOCUS] sharpness 2.7 (best 4.8)
+[FOCUS] sharpness 5.3 (best 15.1)
+[FOCUS] sharpness 16.2 (best 37.2)
+[FOCUS] sharpness 17.2 (best 37.2)
+[FOCUS] sharpness 20.1 (best 37.2)
+[FOCUS] sharpness 10.8 (best 37.2)
+[FOCUS] sharpness 15.4 (best 37.2)
+[FOCUS] sharpness 24.6 (best 37.2)
+[FOCUS] sharpness 24.3 (best 37.2)
+[FOCUS] sharpness 27.5 (best 37.2)
+[FOCUS] sharpness 18.7 (best 37.2)
+[FOCUS] sharpness 21.0 (best 37.2)
+[FOCUS] sharpness 39.4 (best 43.0)
+[FOCUS] sharpness 54.3 (best 54.3)
+[FOCUS] sharpness 66.6 (best 67.6)
+[FOCUS] sharpness 51.6 (best 70.7)
+[FOCUS] sharpness 65.6 (best 91.9)
+[FOCUS] sharpness 21.5 (best 91.9)
+[FOCUS] sharpness 107.6 (best 107.6)
+[FOCUS] sharpness 75.5 (best 109.5)
+[FOCUS] sharpness 86.7 (best 121.2)
+[FOCUS] sharpness 91.4 (best 121.2)
+[FOCUS] sharpness 64.8 (best 121.2)
+[FOCUS] sharpness 101.0 (best 121.2)
+[FOCUS] sharpness 36.4 (best 121.2)
+[FOCUS] sharpness 29.5 (best 121.2)
+[FOCUS] sharpness 43.8 (best 121.2)
+[FOCUS] sharpness 8.8 (best 121.2)
+[FOCUS] sharpness 33.7 (best 121.2)
+[FOCUS] sharpness 57.6 (best 121.2)
+[FOCUS] sharpness 65.2 (best 121.2)
+[FOCUS] sharpness 74.2 (best 121.2)
+[FOCUS] sharpness 44.4 (best 121.2)
+[FOCUS] sharpness 13.9 (best 121.2)
+[FOCUS] sharpness 48.1 (best 121.2)
+[FOCUS] sharpness 72.6 (best 121.2)
+[FOCUS] sharpness 73.9 (best 121.2)
+[FOCUS] sharpness 75.6 (best 121.2)
+[FOCUS] sharpness 86.0 (best 121.2)
+[FOCUS] sharpness 72.4 (best 121.2)
+[FOCUS] sharpness 83.7 (best 121.2)
+[FOCUS] sharpness 80.8 (best 121.2)
+[FOCUS] sharpness 89.5 (best 121.2)
+[FOCUS] sharpness 90.7 (best 121.2)
+[FOCUS] sharpness 87.9 (best 121.2)
+[FOCUS] sharpness 64.7 (best 121.2)
+[FOCUS] sharpness 77.3 (best 121.2)
+[FOCUS] sharpness 78.1 (best 121.2)
+[FOCUS] sharpness 77.7 (best 121.2)
+[FOCUS] sharpness 42.0 (best 121.2)
+[FOCUS] sharpness 63.9 (best 121.2)
+[FOCUS] sharpness 61.6 (best 121.2)
+[FOCUS] sharpness 69.7 (best 121.2)
+[FOCUS] sharpness 50.0 (best 121.2)
+[FOCUS] sharpness 67.6 (best 121.2)
+[FOCUS] sharpness 74.4 (best 121.2)
+[FOCUS] sharpness 78.3 (best 121.2)
+[FOCUS] sharpness 60.1 (best 121.2)
+[FOCUS] sharpness 77.3 (best 121.2)
+[FOCUS] sharpness 71.0 (best 121.2)
+[FOCUS] sharpness 81.0 (best 121.2)
+[FOCUS] sharpness 73.4 (best 121.2)
+[FOCUS] sharpness 74.0 (best 121.2)
+[FOCUS] sharpness 83.2 (best 121.2)
+[FOCUS] sharpness 84.3 (best 121.2)
+[FOCUS] sharpness 76.4 (best 121.2)
+[FOCUS] sharpness 47.7 (best 121.2)
+[FOCUS] sharpness 80.5 (best 121.2)
+[FOCUS] sharpness 82.1 (best 121.2)
+[FOCUS] sharpness 77.3 (best 121.2)
+[FOCUS] sharpness 83.1 (best 121.2)
+[FOCUS] sharpness 76.0 (best 121.2)
+[FOCUS] sharpness 51.8 (best 121.2)
+[FOCUS] sharpness 81.5 (best 121.2)
+[FOCUS] sharpness 43.9 (best 121.2)
+[FOCUS] sharpness 75.3 (best 121.2)
+[FOCUS] sharpness 63.0 (best 121.2)
+[FOCUS] sharpness 77.9 (best 121.2)
+[FOCUS] sharpness 66.3 (best 121.2)
+[FOCUS] sharpness 66.6 (best 121.2)
+[FOCUS] sharpness 80.9 (best 121.2)
+[FOCUS] 취소

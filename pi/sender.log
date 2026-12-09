@@ -1,0 +1,53 @@
+[0:04:29.844827391] [1999]  INFO Camera camera_manager.cpp:340 libcamera v0.7.2+rpt20261009
+[0:04:29.853895948] [2007]  INFO RPI pisp.cpp:725 libpisp version v1.7.0 07-08-2026 (09:22:13)
+[0:04:29.861842339] [2007]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/imx477.json
+[0:04:29.870427433] [2007]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@88000/imx477@1a' for pipeline handler rpi/pisp
+[0:04:29.870459211] [2007]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@88000/imx477@1a to CFE device /dev/media0 and ISP device /dev/media1 using PiSP variant BCM2712_C0
+[0:04:29.873035225] [2007]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+[0:04:29.873057410] [2007]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+[0:04:29.873508983] [1999]  INFO Camera camera.cpp:1216 configuring streams: (0) 2028x1520-RGB888/Rec709/Rec709/None/Full (1) 2028x1520-BGGR_PISP_COMP1/RAW
+[0:04:29.873601261] [2007]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/imx477@1a - Selected sensor format: 2028x1520-SBGGR12_1X12/RAW - Selected CFE format: 2028x1520-PC1B/RAW
+[CAM] started 2028x1520 @ 5 fps
+[CAM] locked exposure 30000 us, gain 1.87, colour gains (2.63, 1.76)
+[NET] waiting for RDK X5 on port 5000 ...
+[NET] RDK X5 connected from 192.168.127.10
+[NET] sent 5.0 fps, 0.84 MB/s, avg 167 KB/frame, skipped 0
+[NET] RDK X5 disconnected ([Errno 32] Broken pipe) - waiting again
+[NET] RDK X5 connected from 192.168.127.10
+[NET] sent 5.0 fps, 0.84 MB/s, avg 168 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.85 MB/s, avg 171 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.81 MB/s, avg 163 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.79 MB/s, avg 157 KB/frame, skipped 0
+[NET] RDK X5 disconnected ([Errno 32] Broken pipe) - waiting again
+[NET] RDK X5 connected from 192.168.127.10
+[NET] sent 5.1 fps, 0.90 MB/s, avg 176 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.85 MB/s, avg 170 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.75 MB/s, avg 150 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.85 MB/s, avg 170 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.92 MB/s, avg 185 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.83 MB/s, avg 165 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.60 MB/s, avg 120 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.77 MB/s, avg 155 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.72 MB/s, avg 143 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.01 MB/s, avg 202 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.31 MB/s, avg 263 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.71 MB/s, avg 343 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.86 MB/s, avg 371 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.87 MB/s, avg 375 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.78 MB/s, avg 356 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.62 MB/s, avg 323 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.27 MB/s, avg 253 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.35 MB/s, avg 270 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.57 MB/s, avg 314 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.65 MB/s, avg 331 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.42 MB/s, avg 286 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.58 MB/s, avg 315 KB/frame, skipped 0
+[NET] RDK X5 disconnected ([Errno 32] Broken pipe) - waiting again
+[NET] RDK X5 connected from 192.168.127.10
+[NET] sent 5.0 fps, 1.48 MB/s, avg 293 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.66 MB/s, avg 333 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.94 MB/s, avg 388 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.95 MB/s, avg 389 KB/frame, skipped 0
+[NET] sent 5.0 fps, 2.03 MB/s, avg 405 KB/frame, skipped 0
+[NET] RDK X5 disconnected ([Errno 32] Broken pipe) - waiting again
+[NET] stopped

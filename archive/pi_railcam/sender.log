@@ -1,0 +1,86 @@
+[0:37:43.338305760] [3849]  INFO Camera camera_manager.cpp:340 libcamera v0.7.2+rpt20261009
+[0:37:43.347044861] [3859]  INFO RPI pisp.cpp:725 libpisp version v1.7.0 07-08-2026 (09:22:13)
+[0:37:43.355794350] [3859]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/imx477.json
+[0:37:43.362809801] [3859]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@88000/imx477@1a' for pipeline handler rpi/pisp
+[0:37:43.362843245] [3859]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@88000/imx477@1a to CFE device /dev/media0 and ISP device /dev/media2 using PiSP variant BCM2712_C0
+[0:37:43.365299470] [3859]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+[0:37:43.365319766] [3859]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+[0:37:43.365760007] [3849]  INFO Camera camera.cpp:1216 configuring streams: (0) 2028x1520-RGB888/Rec709/Rec709/None/Full (1) 2028x1520-BGGR_PISP_COMP1/RAW
+[0:37:43.365847193] [3859]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/imx477@1a - Selected sensor format: 2028x1520-SBGGR12_1X12/RAW - Selected CFE format: 2028x1520-PC1B/RAW
+[CAM] started 2028x1520 @ 5 fps
+[CAM] locked exposure 30000 us, gain 1.87, colour gains (3.26, 1.49)
+[REC] saving frames to /home/bim-tram/railcam/recordings/rec_1202_212735
+[NET] waiting for RDK X5 on port 5000 ...
+qt.qpa.plugin: Could not find the Qt platform plugin "wayland" in "/home/bim-tram/tram_pi/.venv/lib/python3.13/site-packages/cv2/qt/plugins"
+QFontDatabase: Cannot find font directory /home/bim-tram/tram_pi/.venv/lib/python3.13/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/bim-tram/tram_pi/.venv/lib/python3.13/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/bim-tram/tram_pi/.venv/lib/python3.13/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/bim-tram/tram_pi/.venv/lib/python3.13/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/bim-tram/tram_pi/.venv/lib/python3.13/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+[NET] RDK X5 connected from 192.168.127.10
+[NET] sent 5.1 fps, 0.95 MB/s, avg 185 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.73 MB/s, avg 146 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.66 MB/s, avg 132 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.68 MB/s, avg 135 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.74 MB/s, avg 149 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.58 MB/s, avg 116 KB/frame, skipped 0
+[VIEW] closed (still sending)
+[NET] sent 5.0 fps, 0.40 MB/s, avg 80 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.62 MB/s, avg 123 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.58 MB/s, avg 116 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.67 MB/s, avg 134 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.67 MB/s, avg 134 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.92 MB/s, avg 183 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.90 MB/s, avg 181 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.89 MB/s, avg 178 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.89 MB/s, avg 178 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.90 MB/s, avg 179 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.89 MB/s, avg 179 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.90 MB/s, avg 179 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.90 MB/s, avg 180 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.91 MB/s, avg 182 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.92 MB/s, avg 183 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.91 MB/s, avg 182 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.90 MB/s, avg 180 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.90 MB/s, avg 181 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.91 MB/s, avg 182 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.90 MB/s, avg 180 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.90 MB/s, avg 180 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.90 MB/s, avg 180 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.90 MB/s, avg 180 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.90 MB/s, avg 180 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.90 MB/s, avg 180 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.87 MB/s, avg 174 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.88 MB/s, avg 176 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.87 MB/s, avg 174 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.87 MB/s, avg 175 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.87 MB/s, avg 174 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.87 MB/s, avg 174 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.87 MB/s, avg 174 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.87 MB/s, avg 174 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.87 MB/s, avg 175 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.83 MB/s, avg 165 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.61 MB/s, avg 123 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.58 MB/s, avg 116 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.84 MB/s, avg 167 KB/frame, skipped 0
+[NET] sent 5.0 fps, 0.81 MB/s, avg 162 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.20 MB/s, avg 241 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.01 MB/s, avg 201 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.40 MB/s, avg 281 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.43 MB/s, avg 286 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.35 MB/s, avg 269 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.31 MB/s, avg 262 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.30 MB/s, avg 260 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.29 MB/s, avg 260 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.30 MB/s, avg 260 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.30 MB/s, avg 260 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.30 MB/s, avg 260 KB/frame, skipped 0
+[NET] sent 5.0 fps, 1.30 MB/s, avg 260 KB/frame, skipped 0
+[NET] RDK X5 disconnected ([Errno 32] 파이프가 깨어짐) - waiting again
+[NET] stopped
+[REC] saved /home/bim-tram/railcam/recordings/rec_1202_212735

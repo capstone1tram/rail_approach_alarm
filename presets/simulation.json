@@ -1,0 +1,21 @@
+{
+  "name": "시뮬레이션 (모니터 시연)",
+  "memo": "2026-12-02 두 열차 모니터 시연 설정. ROI는 모니터 화면 위치, TV 상자 안 움직임을 지우지 않음(screen_demo). 실제 선로에서는 ROI·A를 다시 잴 것.",
+  "exposure_ms": 30.0,
+  "gain": 1.87,
+  "A": 8800,
+  "T": 2.0,
+  "screen_demo": true,
+  "roi": [
+    960,
+    685,
+    1120,
+    805
+  ],
+  "pwc_scale": 3.8148868635981183,
+  "hz": 5.0,
+  "quality": 90,
+  "record_frames": true,
+  "buzzer_pin": -1,
+  "led_pin": -1
+}

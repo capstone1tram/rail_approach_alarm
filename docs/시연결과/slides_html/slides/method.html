@@ -1,0 +1,16 @@
+<section id="method" class="alt">
+<h2>판정 방식</h2>
+<div class="cards">
+<div class="card"><p class="num">01</p><h3>ROI 자르기</h3><p>선로가 모이는 점 주변 160×120 px만 잘라 3.2배 확대</p></div>
+<div class="card"><p class="num">02</p><h3>1초 움직임</h3><p>지금과 1초 전 장면을 PWC-Net으로 비교, 초당 2 px 넘게 움직인 픽셀</p></div>
+<div class="card"><p class="num">03</p><h3>넓이 판정</h3><p>움직인 넓이가 8,800 px를 넘으면 이번 판정 경보</p></div>
+<div class="card"><p class="num">04</p><h3>확정 경보</h3><p>최근 5번 중 3번 경보면 확정, 부저·LED 신호</p></div>
+</div>
+<div class="legend">
+<p><span class="dot" style="background:#2E8B57;"></span>초록: 정상</p>
+<p><span class="dot" style="background:#E8B923;"></span>노랑: 이번 판정 경보</p>
+<p><span class="dot" style="background:#D62728;"></span>빨강: 확정 경보</p>
+</div>
+<p class="small">YOLO11m은 사람·차처럼 기차가 아닌 물체 상자 안의 움직임을 지우는 보조 역할입니다. 기차 상자는 화면에 파랗게 표시됩니다.</p>
+<aside>기차를 알아보는 방식이 아니라, 카메라가 고정돼 있다는 전제에서 선로 끝의 작은 영역이 1초 동안 얼마나 움직였는지로 판단합니다. 넓이 문턱 8,800 px는 오늘 모니터 시연 장면에서 잰 값입니다.</aside>
+</section>

@@ -1,0 +1,18 @@
+<section id="how">
+<p class="eyebrow">작동 방식</p>
+<h2>카메라가 찍고, X5가 1초 사이 움직임으로 판정합니다</h2>
+<div class="cards">
+<div class="card"><p class="num">1 · 라즈베리파이 5</p><h3>촬영과 전송</h3><p class="txt">HQ 카메라로 2028×1520 화면을 0.2초마다 한 장씩 찍어 랜선으로 X5에 보냅니다.</p></div>
+<div class="card"><p class="num">2 · RDK X5</p><h3>ROI 움직임 계산</h3><p class="txt">먼 선로 부분(ROI)만 잘라 지금과 1초 전을 PWC-Net으로 비교합니다.</p></div>
+<div class="card"><p class="num">3 · RDK X5</p><h3>경보 판정</h3><p class="txt">2 px 넘게 움직인 넓이가 8,800 px를 넘으면 경보, 최근 5번 중 3번이면 확정입니다.</p></div>
+<div class="card"><p class="num">4 · 라즈베리파이 5</p><h3>화면 표시</h3><p class="txt">판정 결과를 돌려받아 제어판 화면에 ROI 색과 YOLO11m이 찾은 열차 상자를 그립니다.</p></div>
+</div>
+<div class="legend">
+<p class="lg"><span class="g">초록 ROI</span> 정상</p>
+<p class="lg"><span class="y">노랑 ROI</span> 이번 판정 경보</p>
+<p class="lg"><span class="r">빨강 ROI</span> 확정 경보</p>
+<p class="lg"><span class="b">파란 상자</span> YOLO가 찾은 열차</p>
+</div>
+<p class="small">실행은 파이의 제어판에서 합니다: 카메라 켜기 → 화면에서 ROI 드래그 → 경보 시작. 녹화 버튼으로 화면을 mp4로 저장합니다.</p>
+<aside>작동 방식은 간단합니다. 파이가 카메라 화면을 0.2초마다 X5로 보내고, X5는 열차가 처음 나타나는 먼 선로 부분만 잘라 1초 전 화면과 비교합니다. 움직인 넓이가 문턱을 넘으면 경보이고, 최근 다섯 번 중 세 번이면 확정 경보입니다. YOLO는 열차를 찾아 상자로 표시하고, 사람이나 차 같은 다른 물체의 움직임을 지우는 보조 역할을 합니다. 실행은 제어판 프로그램 하나로 합니다.</aside>
+</section>

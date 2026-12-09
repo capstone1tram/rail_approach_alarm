@@ -1,0 +1,13 @@
+<section id="compare" class="alt">
+<h2>두 열차 비교</h2>
+<table>
+<tr><th>도착까지 남은 시간 (영상 기준)</th><th>파랑·검정 200 km/h</th><th>빨강·노랑 150 km/h</th></tr>
+<tr><td>기차가 처음 보임</td><td>10.6초 전</td><td>약 7.4초 전 (재생 직후)</td></tr>
+<tr><td>첫 경보</td><td class="hl">5.8초 전</td><td class="hl">7.8초 전 (재생 시작과 같은 순간)</td></tr>
+<tr><td>확정 경보</td><td class="hl">5.4초 전</td><td class="hl">7.4초 전</td></tr>
+<tr><td>YOLO 기차 검출</td><td>2.2초 전</td><td>2.8초 전</td></tr>
+<tr><td>기차 없을 때 넓이</td><td>0~2,600 px</td><td>5,800~8,200 px</td></tr>
+<tr><td>판정</td><td>기차 때문에 난 경보</td><td>재생 시작과 겹쳐 구분 어려움</td></tr>
+</table>
+<aside>움직임 판정은 두 경우 모두 YOLO보다 3초 이상 먼저 경보를 냈습니다. 다만 빨강·노랑은 평상시 넓이가 문턱에 가까워서 결과를 그대로 믿기 어렵습니다.</aside>
+</section>

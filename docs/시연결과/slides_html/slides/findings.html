@@ -1,0 +1,9 @@
+<section id="findings" class="dark" style="justify-content:center;gap:48px;">
+<h2 style="color:#F3F1EA;">발견한 점</h2>
+<div class="cards">
+<div class="card" style="background:#1D2C4F;border-color:#2C3D66;"><h3 style="color:#F3F1EA;font-size:44px;">움직임 판정이 YOLO보다 빠르다</h3><p style="color:#C9D2E3;font-size:32px;">확정 경보가 YOLO 검출보다 3.2초(파랑·검정), 4.6초(빨강·노랑) 앞섰습니다.</p></div>
+<div class="card" style="background:#1D2C4F;border-color:#2C3D66;"><h3 style="color:#F3F1EA;font-size:44px;">밋밋한 하늘이 오경보를 만든다</h3><p style="color:#C9D2E3;font-size:32px;">무늬 없는 하늘에서 모델이 움직임을 지어내, 기차 없이도 넓이가 6,500 px 안팎까지 올라갑니다.</p></div>
+<div class="card" style="background:#1D2C4F;border-color:#2C3D66;"><h3 style="color:#F3F1EA;font-size:44px;">보인 뒤 경보까지 약 5초</h3><p style="color:#C9D2E3;font-size:32px;">파랑·검정은 기차가 보이고 4.8초 뒤에 경보가 났습니다. 멀리 작은 기차는 아직 넓이가 작습니다.</p></div>
+</div>
+<aside>세 가지를 정리하면, 방식 자체는 YOLO보다 빠르게 반응하지만, 장면에 따라 평상시 잡음이 크게 달라서 문턱을 장면마다 맞춰야 하고, 멀리 있는 기차를 더 일찍 잡으려면 확대나 해상도 개선이 필요합니다.</aside>
+</section>

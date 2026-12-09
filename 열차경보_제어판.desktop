@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=열차 접근 경보 제어판
+Exec=/home/bim-tram/Desktop/new_train_capture/gui.sh
+Icon=camera-video
+Terminal=false

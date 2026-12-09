@@ -1,0 +1,14 @@
+<section id="camera" class="alt">
+<p class="eyebrow">결과 2 · 모니터를 카메라로 촬영</p>
+<h2>카메라 촬영: 경보는 났지만 근거로 쓰기 어렵습니다</h2>
+<div class="row">
+<img class="video" src="/_blob/482da7043f996d0d3c11ae61a822c158" data-video="/_blob/d7a175b049885de3f6c7b0711548ed0a" alt="모니터에 튼 실제 영상을 파이 카메라로 찍은 제어판 화면 녹화. 열차가 ROI에 들어온 상태에서 ROI 상자가 빨갛게 바뀌고 ALARM이 표시되며, 이어서 YOLO가 열차를 파란 상자로 표시">
+<div class="col" style="flex:1;">
+<div class="stat hot"><p class="big">19:00:15</p><p class="lab">판정 첫 화면부터 경보 (넓이 약 15만 px)</p></div>
+<div class="stat hot"><p class="big">19:00:16</p><p class="lab">확정 경보, 통과할 때까지 유지</p></div>
+<div class="stat cool"><p class="big">19:00:19</p><p class="lab">YOLO가 열차를 처음 검출</p></div>
+<p class="note">판정이 열차가 이미 ROI에 들어온 뒤에 시작됐습니다. 같은 날 모니터 촬영에서는 열차 없이도 확정 경보가 났으므로, 이 경보가 열차 때문인지는 가릴 수 없습니다.</p>
+</div>
+</div>
+<aside>같은 ROI로 모니터를 카메라로 찍어 돌린 화면입니다. 열차가 들어오면서 경보가 났고, 약 3초 뒤 YOLO가 열차를 검출했습니다. 다만 이 실행은 판정이 시작됐을 때 열차가 이미 ROI 안에 있었습니다. 그리고 앞에서 본 것처럼 모니터 촬영에서는 열차가 없어도 움직임이 크게 잡혔습니다. 그래서 이 결과는 참고용이고, 판정 성능의 근거는 원본 영상 직접 입력 결과로 삼았습니다.</aside>
+</section>

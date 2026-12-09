@@ -1,0 +1,152 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><style>@page{size:1920px 1080px;margin:0}html,body{margin:0;padding:0}section{width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;break-after:page}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}:root { --ink:#16213A; --body:#4A5468; --paper:#F6F4EF; --paper2:#ECE8DF; --navy:#14213D; --orange:#E0662B; --blue:#2F6FD6; --green:#2E8B57; --yellow:#B8860B; --line:#D9D3C7; }
+section { padding:128px; background:var(--paper); color:var(--ink); font-family:'Noto Sans CJK KR', 'Noto Sans KR', Arial, sans-serif; display:flex; flex-direction:column; gap:36px; }
+section.dark { background:var(--navy); color:#F3F1EA; }
+section.alt { background:var(--paper2); }
+h1 { font-size:96px; line-height:1.1; font-weight:900; margin:0; letter-spacing:-1px; }
+h2 { font-size:60px; line-height:1.15; font-weight:900; margin:0; letter-spacing:-0.5px; }
+h3 { font-size:36px; line-height:1.25; font-weight:700; margin:0; }
+p { font-size:30px; line-height:1.5; margin:0; color:var(--body); }
+.dark p { color:#C9D2E3; }
+.eyebrow { font-size:26px; font-weight:700; color:var(--orange); letter-spacing:2px; }
+.sub { font-size:36px; line-height:1.45; color:#C9D2E3; }
+.small { font-size:24px; line-height:1.45; color:var(--body); }
+.row { display:flex; gap:48px; align-items:flex-start; }
+.col { display:flex; flex-direction:column; gap:24px; }
+.cards { display:flex; gap:28px; }
+.card { flex:1; background:#FFFFFF; border:2px solid var(--line); border-radius:20px; padding:36px 32px; display:flex; flex-direction:column; gap:16px; }
+.alt .card { background:#FBFAF6; }
+.card .num { font-family:'Noto Sans CJK KR', Arial, sans-serif; font-size:30px; font-weight:700; color:var(--orange); }
+.card p { font-size:28px; }
+.stat { display:flex; flex-direction:column; gap:4px; padding:12px 0 12px 28px; border-left:8px solid var(--line); }
+.stat .big { font-family:'Space Grotesk', 'Noto Sans CJK KR', 'Noto Sans KR', Arial, sans-serif; font-size:56px; line-height:1.05; font-weight:700; color:var(--ink); }
+.stat .lab { font-size:28px; color:var(--body); }
+.stat.hot { border-left-color:var(--orange); }
+.stat.hot .big { color:var(--orange); }
+.stat.cool { border-left-color:var(--blue); }
+.stat.cool .big { color:var(--blue); }
+.video { width:800px; height:600px; object-fit:contain; background:#0E1526; border-radius:16px; }
+.chart { width:1664px; height:580px; object-fit:contain; background:#FFFFFF; border-radius:16px; }
+.wide { width:1664px; height:528px; object-fit:contain; background:#FFFFFF; border-radius:16px; }
+.note { font-size:26px; line-height:1.45; color:var(--ink); background:#FFF3E8; border-left:8px solid var(--orange); padding:20px 28px; border-radius:8px; }
+.legend { display:flex; gap:40px; }
+.legend p { font-size:28px; color:var(--ink); }
+.dot { display:inline-block; width:26px; height:26px; border-radius:6px; margin-right:12px; }
+table { border-collapse:collapse; width:1664px; }
+th { font-size:28px; font-weight:700; text-align:left; padding:20px 24px; background:var(--navy); color:#F3F1EA; }
+td { font-size:28px; padding:20px 24px; border-bottom:2px solid var(--line); color:var(--ink); background:#FFFFFF; }
+td.hl { color:var(--orange); font-weight:700; }
+.big-statement { font-size:72px; line-height:1.25; font-weight:900; color:#F3F1EA; }
+.big-statement .acc { color:var(--orange); }
+</style></head><body><section id="cover" class="dark" style="justify-content:center;">
+<p class="eyebrow">시연 결과 보고 · 2026-12-02</p>
+<h1>열차 접근 경보<br>시연 결과</h1>
+<p class="sub">고정 카메라 + RDK X5 움직임 판정으로<br>2.4 km에서 출발한 두 열차(150·200 km/h)를 시험했습니다</p>
+
+</section>
+<section id="setup">
+<h2>시험 구성</h2>
+<img class="wide" src="fig_pipeline.png" alt="구성도: 라즈베리파이 카메라가 0.2초마다 사진을 랜선으로 RDK X5에 보내고, X5가 ROI 자르기, PWC-Net 움직임, YOLO 물체 지우기, 판정을 거쳐 결과를 파이 화면으로 돌려보낸다">
+<p class="small">모니터에 시뮬레이션 영상을 띄우고 HQ 카메라로 촬영 · 2028×1520, 5 fps · 노출 30 ms·게인 1.87 고정 · ROI (960,685)~(1120,805)</p>
+
+</section>
+<section id="method" class="alt">
+<h2>판정 방식</h2>
+<div class="cards">
+<div class="card"><p class="num">01</p><h3>ROI 자르기</h3><p>선로가 모이는 점 주변 160×120 px만 잘라 3.2배 확대</p></div>
+<div class="card"><p class="num">02</p><h3>1초 움직임</h3><p>지금과 1초 전 장면을 PWC-Net으로 비교, 초당 2 px 넘게 움직인 픽셀</p></div>
+<div class="card"><p class="num">03</p><h3>넓이 판정</h3><p>움직인 넓이가 8,800 px를 넘으면 이번 판정 경보</p></div>
+<div class="card"><p class="num">04</p><h3>확정 경보</h3><p>최근 5번 중 3번 경보면 확정, 부저·LED 신호</p></div>
+</div>
+<div class="legend">
+<p><span class="dot" style="background:#2E8B57;"></span>초록: 정상</p>
+<p><span class="dot" style="background:#E8B923;"></span>노랑: 이번 판정 경보</p>
+<p><span class="dot" style="background:#D62728;"></span>빨강: 확정 경보</p>
+</div>
+<p class="small">YOLO11m은 사람·차처럼 기차가 아닌 물체 상자 안의 움직임을 지우는 보조 역할입니다. 기차 상자는 화면에 파랗게 표시됩니다.</p>
+
+</section>
+<section id="cond">
+<h2>시험 조건</h2>
+<table>
+<tr><th>열차</th><th>속도</th><th>출발 위치</th><th>화면 녹화 파일</th></tr>
+<tr><td>파랑·검정</td><td>200 km/h</td><td>2.4 km</td><td>view_1202_213605_파랑검정_200kmh.mp4 (20초)</td></tr>
+<tr><td>빨강·노랑</td><td>150 km/h</td><td>2.4 km</td><td>view_1202_214335_빨강노랑_150kmh.mp4 (14초)</td></tr>
+</table>
+<p>같은 카메라 위치, 같은 ROI, 같은 문턱(A = 8,800 px, T = 초당 2 px)으로 시험했습니다.</p>
+<p class="note">이 발표의 시간은 모두 <b>기차가 카메라에 닿기까지 남은 시간(초, 영상 기준)</b>입니다. 녹화 프레임(0.2초 간격)과 X5 판정 기록을 맞춰서 쟀습니다.</p>
+
+</section>
+<section id="blue">
+<p class="eyebrow" style="color:#2F6FD6;">결과 1 · 파랑·검정 200 km/h</p>
+<h2>도착 5.8초 전에 경보, 5.4초 전에 확정</h2>
+<div class="row">
+<img class="video" src="still_blue.jpg" alt="파랑·검정 열차가 다가올 때 파이 화면 녹화: ROI 상자가 초록에서 빨강으로 바뀌고 YOLO가 기차를 파란 상자로 표시">
+<div class="col" style="flex:1;">
+<div class="stat"><p class="big">10.6초 전</p><p class="lab">기차가 선로 끝에 처음 보임</p></div>
+<div class="stat hot"><p class="big">5.8초 전</p><p class="lab">첫 경보 (움직임 9,392 px)</p></div>
+<div class="stat hot"><p class="big">5.4초 전</p><p class="lab">확정 경보 (5번 중 3번)</p></div>
+<div class="stat cool"><p class="big">2.2초 전</p><p class="lab">YOLO가 기차를 처음 검출</p></div>
+</div>
+</div>
+
+</section>
+<section id="bluechart">
+<h2>파랑·검정: ROI 움직임 넓이</h2>
+<img class="chart" src="area_blue.png" alt="파랑·검정 열차의 ROI 움직임 넓이 그래프: 재생 직후 짧은 튐(14.5초 전) 뒤 2,600 px 이하로 조용하다가 6초 전부터 급히 올라 5.8초 전에 문턱 8,800 px를 넘고 도착까지 15,000~19,000 px 유지">
+<p class="small">기차가 없을 때 0~2,600 px로 조용합니다. 14.5초 전의 짧은 튐은 영상 재생을 시작한 순간이고, 확정 경보까지 가지 않았습니다.</p>
+
+</section>
+<section id="red">
+<p class="eyebrow">결과 2 · 빨강·노랑 150 km/h</p>
+<h2>재생 직후부터 경보, YOLO는 2.8초 전</h2>
+<div class="row">
+<img class="video" src="still_red.jpg" alt="빨강·노랑 열차가 다가올 때 파이 화면 녹화: ROI 상자가 빨강이고 기차가 가까워지자 YOLO 파란 상자가 나타남">
+<div class="col" style="flex:1;">
+<div class="stat hot"><p class="big">7.8초 전</p><p class="lab">첫 경보 (영상 재생 시작과 같은 순간)</p></div>
+<div class="stat hot"><p class="big">7.4초 전</p><p class="lab">확정 경보 · 기차가 점으로 보임</p></div>
+<div class="stat cool"><p class="big">2.8초 전</p><p class="lab">YOLO가 기차를 처음 검출</p></div>
+<p class="note">재생 전에도 넓이가 5,800~8,200 px로 문턱에 가까웠습니다. 첫 경보가 기차 때문인지 재생 시작 때문인지는 구분하기 어렵습니다.</p>
+</div>
+</div>
+
+</section>
+<section id="redchart">
+<h2>빨강·노랑: ROI 움직임 넓이</h2>
+<img class="chart" src="area_red.png" alt="빨강·노랑 열차의 ROI 움직임 넓이 그래프: 재생 전 5,800~8,200 px, 7.8초 전 재생과 함께 12,000 px대로 올라 경보, 2.8초 전부터 16,000~19,000 px">
+<p class="small">재생 전 5,800~8,200 px → 재생과 함께 8,400~13,400 px → 기차가 커지는 2.8초 전부터 16,000 px 이상.</p>
+
+</section>
+<section id="compare" class="alt">
+<h2>두 열차 비교</h2>
+<table>
+<tr><th>도착까지 남은 시간 (영상 기준)</th><th>파랑·검정 200 km/h</th><th>빨강·노랑 150 km/h</th></tr>
+<tr><td>기차가 처음 보임</td><td>10.6초 전</td><td>약 7.4초 전 (재생 직후)</td></tr>
+<tr><td>첫 경보</td><td class="hl">5.8초 전</td><td class="hl">7.8초 전 (재생 시작과 같은 순간)</td></tr>
+<tr><td>확정 경보</td><td class="hl">5.4초 전</td><td class="hl">7.4초 전</td></tr>
+<tr><td>YOLO 기차 검출</td><td>2.2초 전</td><td>2.8초 전</td></tr>
+<tr><td>기차 없을 때 넓이</td><td>0~2,600 px</td><td>5,800~8,200 px</td></tr>
+<tr><td>판정</td><td>기차 때문에 난 경보</td><td>재생 시작과 겹쳐 구분 어려움</td></tr>
+</table>
+
+</section>
+<section id="findings" class="dark" style="justify-content:center;gap:48px;">
+<h2 style="color:#F3F1EA;">발견한 점</h2>
+<div class="cards">
+<div class="card" style="background:#1D2C4F;border-color:#2C3D66;"><h3 style="color:#F3F1EA;font-size:44px;">움직임 판정이 YOLO보다 빠르다</h3><p style="color:#C9D2E3;font-size:32px;">확정 경보가 YOLO 검출보다 3.2초(파랑·검정), 4.6초(빨강·노랑) 앞섰습니다.</p></div>
+<div class="card" style="background:#1D2C4F;border-color:#2C3D66;"><h3 style="color:#F3F1EA;font-size:44px;">밋밋한 하늘이 오경보를 만든다</h3><p style="color:#C9D2E3;font-size:32px;">무늬 없는 하늘에서 모델이 움직임을 지어내, 기차 없이도 넓이가 6,500 px 안팎까지 올라갑니다.</p></div>
+<div class="card" style="background:#1D2C4F;border-color:#2C3D66;"><h3 style="color:#F3F1EA;font-size:44px;">보인 뒤 경보까지 약 5초</h3><p style="color:#C9D2E3;font-size:32px;">파랑·검정은 기차가 보이고 4.8초 뒤에 경보가 났습니다. 멀리 작은 기차는 아직 넓이가 작습니다.</p></div>
+</div>
+
+</section>
+<section id="next">
+<h2>개선 방향과 다음 단계</h2>
+<div class="cards">
+<div class="card"><p class="num">01</p><h3>ROI에서 하늘 줄이기</h3><p>선로·자갈 위주로 다시 잡거나, 무늬 없는 픽셀을 판정에서 빼기</p></div>
+<div class="card"><p class="num">02</p><h3>장면마다 문턱 다시 재기</h3><p>기차 없이 1~2분 켜 두고 평상시 최대 넓이의 약 1.2배로 A 설정</p></div>
+<div class="card"><p class="num">03</p><h3>더 일찍 잡기</h3><p>ROI 확대 배율·해상도를 높여 선로 끝의 작은 기차 움직임을 키우기</p></div>
+<div class="card"><p class="num">04</p><h3>실제 현장 시험</h3><p>삼각대 고정, 노출 고정, 기차 없는 시간의 오경보 횟수 함께 기록</p></div>
+</div>
+<p class="small">모든 실행 코드와 화면 녹화는 바탕화면 new_train_capture 폴더(pi/, x5/, results/)에 있습니다.</p>
+
+</section>
+</body></html>
